@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مقدمة - ص. عمرو النجار</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        /* AXIOMATIC RESEARCH™ - Speaker Intro Stylesheet v2.0 */
+        :root {
+            --deep-violet: #7C3AED;
+            --action-blue: #3B82F6;
+            --background-color: #FFFFFF;
+            --soft-lavender: #F5F3FF;
+            --light-text: #FFFFFF;
+            --dark-text: #1F2937;
+            --subtle-text: #4B5563;
+            --border-color: #E5E7EB;
+            --shadow-color: rgba(99, 102, 241, 0.1);
+            --font-family: 'IBM Plex Sans Arabic', sans-serif;
+        }
+
+        html { scroll-behavior: smooth; }
+        body {
+            font-family: var(--font-family);
+            margin: 0;
+            padding: 40px 0;
+            background-color: #E5E7EB;
+            color: var(--dark-text);
+            line-height: 1.8;
+            text-align: right; /* Default text alignment for Arabic */
+        }
+
+        .slide-container {
+            width: 1280px;
+            min-height: 720px;
+            margin: 40px auto;
+            background-color: var(--background-color);
+            box-shadow: 0 20px 40px -10px var(--shadow-color);
+            overflow: hidden;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            border-radius: 16px;
+            border: 1px solid var(--border-color);
+            page-break-after: always;
+        }
+        
+        .slide-header {
+            background: linear-gradient(135deg, #5b21b6 0%, var(--deep-violet) 100%);
+            color: var(--light-text);
+            padding: 15px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-shrink: 0;
+        }
+        .slide-header .logo { font-weight: 700; font-size: 24px; }
+        .slide-header .slide-number { font-size: 16px; opacity: 0.8; font-family: 'Inter', sans-serif; }
+        
+        .slide-footer {
+            background-color: #F9FAFB; color: var(--subtle-text); padding: 10px 40px;
+            display: flex; justify-content: space-between; align-items: center;
+            font-size: 14px; border-top: 1px solid var(--border-color);
+            margin-top: auto; flex-shrink: 0;
+        }
+        .footer-left { font-weight: 700; color: var(--deep-violet); }
+        .footer-right { font-style: italic; }
+
+        .slide-content { padding: 40px 60px; flex-grow: 1; display: flex; flex-direction: column; }
+        
+        /* Centered content for slides starting from "The Journey" slide */
+        .slide-content.centered {
+            text-align: center;
+        }
+        
+        .slide-content.centered h2, 
+        .slide-content.centered h3, 
+        .slide-content.centered p, 
+        .slide-content.centered li {
+            text-align: center;
+        }
+        
+        .slide-content.centered ul {
+            text-align: center;
+            padding: 0;
+        }
+        
+        .slide-content.centered li {
+            justify-content: center;
+            align-items: center;
+        }
+        
+        .slide-content.centered .badge-container {
+            justify-content: center;
+        }
+        
+        h2 { font-size: 48px; color: var(--deep-violet); border-bottom: 3px solid var(--soft-lavender); padding-bottom: 10px; margin-bottom: 30px; font-weight: 700; }
+        h3 { font-size: 32px; margin-bottom: 15px; color: #5b21b6; font-weight: 700;}
+        p, li { font-size: 24px; color: var(--subtle-text); line-height: 1.7; }
+        ul { list-style: none; padding-right: 0; margin-top: 25px;}
+        li { margin-bottom: 20px; display: flex; align-items: flex-start; }
+        li .icon {
+            font-size: 28px;
+            color: var(--deep-violet);
+            margin-left: 20px;
+            margin-top: 5px;
+            width: 30px;
+        }
+        strong, .highlight { color: var(--deep-violet); font-weight: 700; }
+
+        /* Centered Intro Slide */
+        .intro-slide {
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+        .profile-photo {
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            border: 8px solid var(--soft-lavender);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+            margin-bottom: 30px;
+        }
+        .intro-slide h1 {
+            font-size: 64px;
+            margin: 0;
+            color: var(--deep-violet);
+        }
+        .intro-slide .subtitle {
+            font-size: 28px;
+            color: var(--subtle-text);
+            margin-top: 10px;
+            max-width: 80%;
+            margin-right: auto;
+            margin-left: auto;
+        }
+        
+        .quote-slide {
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            background-color: #FFFFFF; /* Changed from var(--soft-lavender) to white */
+        }
+        .quote-slide blockquote {
+            font-family: 'Amiri', serif; /* A more literary font for the quote */
+            font-size: 48px;
+            font-weight: 700;
+            color: var(--deep-violet);
+            max-width: 80%;
+            margin: 0;
+            line-height: 1.6;
+        }
+        .quote-slide p {
+            font-size: 24px;
+            color: var(--subtle-text);
+            margin-top: 25px;
+        }
+
+        .badge-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin-top: 25px;
+            justify-content: flex-start;
+        }
+        .badge {
+            background-color: var(--soft-lavender);
+            color: var(--deep-violet);
+            padding: 8px 18px;
+            border-radius: 20px;
+            font-size: 18px;
+            font-weight: 500;
+        }
+
+        .animated { animation: fadeIn 0.8s ease-out forwards; opacity: 0; }
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(15px); } to { opacity: 1; transform: translateY(0); } }
+        .delay-1 { animation-delay: 0.2s; } .delay-2 { animation-delay: 0.4s; }
+        .delay-3 { animation-delay: 0.6s; }
+
+    </style>
+</head>
+<body>
+
+<!-- Slide 1: Introduction -->
+<div class="slide-container">
+    <div class="slide-header">
+        <div class="logo">مقدمة الورشة</div>
+    </div>
+    <div class="slide-content intro-slide">
+        <img src="Amr.jpg" alt="صورة ص. عمرو النجار" class="profile-photo animated">
+        <h1 class="animated delay-1">أهلا بكم، أنا عمرو النجار</h1>
+        <p class="subtitle animated delay-2">صيدلاني مثلكم، يجمعنا شغف مشترك نحو تطوير مهنتنا والارتقاء بها.</p>
+    </div>
+    <div class="slide-footer">
+        <div class="footer-left">من أنا؟</div>
+        <div class="footer-right">الرحلة التي قادتنا إلى ورشة اليوم.</div>
+    </div>
+</div>
+
+<!-- Slide 2: The Core Philosophy -->
+<div class="slide-container">
+     <div class="slide-header">
+        <div class="logo">مقدمة الورشة</div>
+    </div>
+    <div class="slide-content quote-slide">
+        <blockquote class="animated">
+            "وَمَا السَّيْفُ إِلَّا بَزُّ غَادٍ لِزِينَةٍ<br>إِذَا لَمْ يَكُنْ أَمْضَى مِنَ السَّيْفِ حَامِلُه"
+        </blockquote>
+        <p class="animated delay-1">
+            - البحتري
+        </p>
+        <p class="animated delay-2" style="max-width: 70%; margin-right:auto; margin-left:auto; margin-top: 30px;">
+            الأدوات الرقمية والذكاء الاصطناعي هي سيوف عصرنا. <br> لكن قيمتها الحقيقية لا تكمن في حدتها، بل في حكمة وبراعة من يستخدمها. <br>ورشتنا اليوم هي عن صقل "حامل السيف".
+        </p>
+    </div>
+     <div class="slide-footer">
+        <div class="footer-left">فلسفتي</div>
+        <div class="footer-right">السلاح بضاربه، لا بحده فقط.</div>
+    </div>
+</div>
+
+<!-- Slide 3: The Journey - Bridging Two Worlds -->
+<div class="slide-container">
+    <div class="slide-header">
+        <div class="logo">مقدمة الورشة</div>
+    </div>
+    <div class="slide-content centered">
+        <h2>الرحلة: من الصيدلة إلى البيانات والعودة</h2>
+        <p>رحلتي المهنية هي مزيج بين عالمين، وهذا المزيج هو أساس ورشة اليوم:</p>
+        <ul>
+            <li class="animated">
+                <div class="icon"><i class="fas fa-pills"></i></div>
+                <div>
+                    <h3>الأساس الصيدلاني (العلم والتعاطف)</h3>
+                    <p>تخرجت من <strong class="highlight">الجامعة الهاشمية</strong>، مما منحني فهما عميقا للمنتجات الطبية، وآليات عملها، وتأثيرها السريري. <br> هذا هو الأساس الذي لا يمكن بدونه فهم "لماذا" نبحث.</p>
+                </div>
+            </li>
+            <li class="animated delay-1">
+                <div class="icon"><i class="fas fa-chart-line"></i></div>
+                <div>
+                    <h3>الخبرة الرقمية والبيانات (المنطق والكفاءة)</h3>
+                    <p>عملي كمشرف تسويق رقمي في <strong class="highlight">مستودع أدوية ابن خلدون</strong> <br> بنى لدي شغفا بتحليل البيانات وفهم سلوك الجمهور، وتطبيق أطر عمل استراتيجية.</p>
+                </div>
+            </li>
+             <li class="animated delay-2">
+                <div class="icon"><i class="fas fa-brain"></i></div>
+                <div>
+                    <h3>الاهتمام التقني (القوة والأتمتة)</h3>
+                    <p>أنا مهتم بشدة بـ<strong class="highlight">علم البيانات، والبرمجة</strong> <br> مما يسمح لي بفهم كيف تعمل أدوات الذكاء الاصطناعي وكيفية تطويعها لخدمة أهدافنا الصيدلانية.</p>
+                </div>
+            </li>
+        </ul>
+    </div>
+     <div class="slide-footer">
+        <div class="footer-left">تقاطع الخبرات</div>
+        <div class="footer-right">ورشة اليوم هي نتاج الجمع بين هذه العوالم الثلاثة.</div>
+    </div>
+</div>
+
+<!-- Slide 4: Skills & Expertise -->
+<div class="slide-container">
+     <div class="slide-header">
+        <div class="logo">مقدمة الورشة</div>
+    </div>
+    <div class="slide-content centered">
+        <h2>الخبرات والمهارات الأساسية</h2>
+        <p>هذه هي المجالات التي تشكل جوهر خبرتي، والتي ستنعكس في محتوى هذه الورشة:</p>
+        <div class="badge-container">
+            <span class="badge animated">استراتيجية الرعاية الصحية الرقمية</span>
+            <span class="badge animated delay-1">علم البيانات والتحليلات</span>
+            <span class="badge animated delay-2">ذكاء الأعمال (BI)</span>
+            <span class="badge animated delay-3">تطبيقات الذكاء الاصطناعي و NLP</span>
+            <span class="badge animated">استراتيجية المحتوى الطبي</span>
+            <span class="badge animated delay-1">تحليل سلوك الجمهور</span>
+            <span class="badge animated delay-2">أبحاث السوق والمنافسين</span>
+            <span class="badge animated delay-3">التفكير الاستراتيجي والنقدي</span>
+        </div>
+        <h3 style="margin-top: 40px;">لماذا هذا مهم لكم؟</h3>
+        <p>لأن ورشة اليوم ليست مجرد تجميع لمعلومات من الإنترنت. <br> إنها خلاصة تجربة عملية تجمع بين فهم عميق لاحتياجاتكم كصيادلة <br> وبين معرفة تقنية متقدمة بالأدوات التي يمكن أن تلبي هذه الاحتياجات بكفاءة وأمان.</p>
+    </div>
+     <div class="slide-footer">
+        <div class="footer-left">مجموعة المهارات</div>
+        <div class="footer-right">مزيج فريد لتقديم قيمة استثنائية.</div>
+    </div>
+</div>
+
+<!-- Slide 5: Why This Workshop? -->
+<div class="slide-container">
+    <div class="slide-header">
+        <div class="logo">مقدمة الورشة</div>
+    </div>
+    <div class="slide-content centered">
+        <h2>لماذا هذه الورشة الآن؟</h2>
+        <p>لأننا في نقطة تحول تاريخية في مهنة الصيدلة. <br>الفجوة بين حجم المعلومات المتاحة وقدرتنا على معالجتها تتسع بسرعة. <br>هذه الورشة هي الجسر لسد هذه الفجوة.</p>
+        <ul>
+            <li class="animated">
+                <div class="icon"><i class="fas fa-exclamation-triangle"></i></div>
+                <div>
+                    <h3>لمواجهة "فوضى المعلومات"</h3>
+                    <p>المريض يأتي بمعلومات من TikTok، الطبيب مشغول، والأدلة تتغير يوميا. <br>نحتاج نظاما للتعامل مع هذه الفوضى.</p>
+                </div>
+            </li>
+            <li class="animated delay-1">
+                <div class="icon"><i class="fas fa-cogs"></i></div>
+                <div>
+                    <h3>لتحويل الذكاء الاصطناعي من "تهديد" إلى "أداة"</h3>
+                    <p>بدلا من الخوف من هلوسات الذكاء الاصطناعي <br> سنتعلم كيف نجعله يعمل لصالحنا، تحت قيادتنا وإشرافنا الكامل.</p>
+                </div>
+            </li>
+            <li class="animated delay-2">
+                <div class="icon"><i class="fas fa-user-shield"></i></div>
+                <div>
+                    <h3>لإعادة تعريف قيمة الصيدلاني</h3>
+                    <p>قيمتنا الحقيقية ليست في حفظ المعلومات <br> بل في القدرة على الوصول إليها، تقييمها، وتطبيقها.<br> هذه الورشة هي عن تمكين هذه القيمة.</p>
+                </div>
+            </li>
+        </ul>
+    </div>
+    <div class="slide-footer">
+        <div class="footer-left">الهدف الأسمى</div>
+        <div class="footer-right">تجهيزكم بالأدوات والعقلية اللازمة لقيادة المستقبل، لا اللحاق به.</div>
+    </div>
+</div>
+
+</body>
+</html>
